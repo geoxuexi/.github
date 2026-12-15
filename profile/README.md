@@ -40,13 +40,13 @@ GEO（生成式引擎优化）研究的是：怎样让豆包、DeepSeek、通义
 | 项目 | 说明 | |
 |---|---|---|
 | [**geo-course**](https://github.com/geoxuexi/geo-course) | 7 天免费入门课的大纲、每天的要点、动手清单和模板 | <a href="https://github.com/geoxuexi/geo-course/stargazers"><img alt="stars" src="https://img.shields.io/github/stars/geoxuexi/geo-course?style=flat&logo=github&color=yellow"></a> |
-| [**geo-tools**](https://github.com/geoxuexi/geo-tools) | 门禁检查（AI 爬虫能不能读到你的网站）、体检问卷（AI 体检问题清单） | <a href="https://github.com/geoxuexi/geo-tools/stargazers"><img alt="stars" src="https://img.shields.io/github/stars/geoxuexi/geo-tools?style=flat&logo=github&color=yellow"></a> |
+| [**geo-tools**](https://github.com/geoxuexi/geo-tools) | AI 爬虫检测（AI 爬虫能不能读到你的网站）、GEO 提示词生成器（生成客户会问 AI 的问题清单） | <a href="https://github.com/geoxuexi/geo-tools/stargazers"><img alt="stars" src="https://img.shields.io/github/stars/geoxuexi/geo-tools?style=flat&logo=github&color=yellow"></a> |
 | [**ruanwen**](https://github.com/geoxuexi/ruanwen) | 中文品牌稿写作与质检 Skill：过得了审稿，AI 愿意引用，不踩广告法 | <a href="https://github.com/geoxuexi/ruanwen/stargazers"><img alt="stars" src="https://img.shields.io/github/stars/geoxuexi/ruanwen?style=flat&logo=github&color=yellow"></a> |
 
 ## 从哪里开始
 
 - **想学 GEO**：从 [7 天免费课程](https://geoxuexi.net/start/) 的第 1 天开始，每天 1 到 2 小时。
-- **想马上查自己的网站**：打开 [门禁检查](https://geoxuexi.net/tools/site-check/)，填一个网址。
+- **想马上查自己的网站**：打开 [AI 爬虫检测](https://geoxuexi.net/tools/site-check/)，填一个网址。
 - **想看数据**：[AI 引用榜](https://geoxuexi.net/data/) 每周更新，记录国内 AI 引用了哪些网站。
 
 ## 我们自己也是案例
