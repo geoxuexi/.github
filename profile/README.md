@@ -30,16 +30,16 @@
 
 GEO（生成式引擎优化）研究的是：怎样让豆包、DeepSeek、通义千问、腾讯元宝这类 AI 在回答问题时引用你的内容。
 
-中文的 GEO 资料零散、互相矛盾。[GEO学习网](https://geoxuexi.net/) 做三件事：把入门路径讲清楚，每个结论给出处；每周实测国内 AI 到底引用了谁，数据公开；把课里用到的工具做出来，免费给大家用。
+中文的 GEO 资料零散、互相矛盾。[GEO学习网](https://geoxuexi.cn/) 做三件事：把入门路径讲清楚，每个结论给出处；每周实测国内 AI 到底引用了谁，数据公开；把课里用到的工具做出来，免费给大家用。
 
 ## 核心专题与公开数据
 
-- **开始学习**：[7 天免费 GEO 教程](https://geoxuexi.net/start/)，每天 1 到 2 小时；想继续深入，可以看[全部 GEO 课程](https://geoxuexi.net/courses/)。
-- **理解概念**：[GEO 和 SEO 的区别与配合方式](https://geoxuexi.net/learn/geo-vs-seo/)，以及[GEO 中文术语词典](https://geoxuexi.net/glossary/)。
-- **平台观察**：[豆包如何引用网页](https://geoxuexi.net/ai/doubao/)、[DeepSeek 联网搜索的引用来源](https://geoxuexi.net/ai/deepseek/)。
-- **网站与效果检测**：[免费检查 AI 爬虫能否读取你的网站](https://geoxuexi.net/tools/site-check/)、[选择 GEO 监测工具前需要准备什么](https://geoxuexi.net/tools/monitoring/)、[GEO 效果的衡量指标](https://geoxuexi.net/learn/measure-geo/)，以及[如何解读 GEO 监控报告](https://geoxuexi.net/start/day-7/)。
-- **公开数据**：[每周 AI 引用榜](https://geoxuexi.net/data/)，记录国内 AI 引用了哪些网站。
-- **合规参考**：[上海 GEO 合规指引（2026）](https://geoxuexi.net/dongtai/policy/shanghai-geo-compliance-guideline-2026/)。
+- **开始学习**：[7 天免费 GEO 教程](https://geoxuexi.cn/start/)，每天 1 到 2 小时；想继续深入，可以看[全部 GEO 课程](https://geoxuexi.cn/courses/)。
+- **理解概念**：[GEO 和 SEO 的区别与配合方式](https://geoxuexi.cn/learn/geo-vs-seo/)，以及[GEO 中文术语词典](https://geoxuexi.cn/glossary/)。
+- **平台观察**：[豆包如何引用网页](https://geoxuexi.cn/ai/doubao/)、[DeepSeek 联网搜索的引用来源](https://geoxuexi.cn/ai/deepseek/)。
+- **网站与效果检测**：[免费检查 AI 爬虫能否读取你的网站](https://geoxuexi.cn/tools/site-check/)、[选择 GEO 监测工具前需要准备什么](https://geoxuexi.cn/tools/monitoring/)、[GEO 效果的衡量指标](https://geoxuexi.cn/learn/measure-geo/)，以及[如何解读 GEO 监控报告](https://geoxuexi.cn/start/day-7/)。
+- **公开数据**：[每周 AI 引用榜](https://geoxuexi.cn/data/)，记录国内 AI 引用了哪些网站。
+- **合规参考**：[上海 GEO 合规指引（2026）](https://geoxuexi.cn/dongtai/policy/shanghai-geo-compliance-guideline-2026/)。
 
 ## 我们自己也是案例
 
